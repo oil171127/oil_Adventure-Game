@@ -1,0 +1,6 @@
+{
+  "name": "Interactive 3D Adventure – The Lost World",
+  "description": "An interactive 3D open-world fantasy adventure game built with Three.js and WebGL featuring 7 explorable zones, dynamic day/night cycles, quests, combat, inventory, and progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
